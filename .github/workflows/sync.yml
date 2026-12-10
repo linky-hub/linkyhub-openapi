@@ -1,0 +1,30 @@
+name: sync
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull the live spec
+        run: |
+          curl -fsSL https://linkyhub.net/api/v3/openapi.json -o live.json
+          # Normalize formatting so only real changes show up in the diff.
+          node -e 'const fs=require("fs");fs.writeFileSync("openapi.json",JSON.stringify(JSON.parse(fs.readFileSync("live.json","utf8")),null,2)+"\n")'
+          rm live.json
+          ./to-yaml.sh
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: sync/openapi
+          commit-message: "Sync openapi.json from linkyhub.net"
+          title: "Sync OpenAPI spec from linkyhub.net"
+          body: "The live spec at https://linkyhub.net/api/v3/openapi.json changed. Merging this lets SDKs and the Postman collection regenerate from it."
+          delete-branch: true
