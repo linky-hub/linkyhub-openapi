@@ -1823,6 +1823,10 @@
                                   "description": "Use a colour like #4f46e5, #4f46e580 (with transparency), rgb(79 70 229 / 50%), hsl(243 75% 59%), oklch(0.51 0.23 277) or a name like white."
                                 },
                                 "description": "Gradient border colours (replaces color)."
+                              },
+                              "gradientMask": {
+                                "type": "boolean",
+                                "description": "Draw the gradient border as a masked ring, so a translucent fill shows what is behind the card, not the gradient. Default false."
                               }
                             },
                             "additionalProperties": false
@@ -6282,6 +6286,10 @@
                                   "description": "Use a colour like #4f46e5, #4f46e580 (with transparency), rgb(79 70 229 / 50%), hsl(243 75% 59%), oklch(0.51 0.23 277) or a name like white."
                                 },
                                 "description": "Gradient border colours (replaces color)."
+                              },
+                              "gradientMask": {
+                                "type": "boolean",
+                                "description": "Draw the gradient border as a masked ring, so a translucent fill shows what is behind the card, not the gradient. Default false."
                               }
                             },
                             "additionalProperties": false
@@ -17410,6 +17418,10 @@
                                             "type": "boolean",
                                             "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                           },
+                                          "clientGeo": {
+                                            "type": "boolean",
+                                            "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                          },
                                           "cmpTimeoutMs": {
                                             "type": "integer",
                                             "minimum": 0,
@@ -18496,6 +18508,17 @@
                                         },
                                         "additionalProperties": false,
                                         "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                      },
+                                      "csp": {
+                                        "type": "object",
+                                        "properties": {
+                                          "nonce": {
+                                            "type": "boolean",
+                                            "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "description": "Content-Security-Policy of the public page."
                                       }
                                     },
                                     "additionalProperties": false,
@@ -21215,6 +21238,10 @@
                                             "type": "boolean",
                                             "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                           },
+                                          "clientGeo": {
+                                            "type": "boolean",
+                                            "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                          },
                                           "cmpTimeoutMs": {
                                             "type": "integer",
                                             "minimum": 0,
@@ -22301,6 +22328,17 @@
                                         },
                                         "additionalProperties": false,
                                         "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                      },
+                                      "csp": {
+                                        "type": "object",
+                                        "properties": {
+                                          "nonce": {
+                                            "type": "boolean",
+                                            "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "description": "Content-Security-Policy of the public page."
                                       }
                                     },
                                     "additionalProperties": false,
@@ -24906,6 +24944,10 @@
                                     "type": "boolean",
                                     "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                   },
+                                  "clientGeo": {
+                                    "type": "boolean",
+                                    "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                  },
                                   "cmpTimeoutMs": {
                                     "type": "integer",
                                     "minimum": 0,
@@ -25992,6 +26034,17 @@
                                 },
                                 "additionalProperties": false,
                                 "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                              },
+                              "csp": {
+                                "type": "object",
+                                "properties": {
+                                  "nonce": {
+                                    "type": "boolean",
+                                    "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                  }
+                                },
+                                "additionalProperties": false,
+                                "description": "Content-Security-Policy of the public page."
                               }
                             },
                             "additionalProperties": false,
@@ -49441,6 +49494,10 @@
                                             "type": "boolean",
                                             "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                           },
+                                          "clientGeo": {
+                                            "type": "boolean",
+                                            "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                          },
                                           "cmpTimeoutMs": {
                                             "type": "integer",
                                             "minimum": 0,
@@ -50527,6 +50584,17 @@
                                         },
                                         "additionalProperties": false,
                                         "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                      },
+                                      "csp": {
+                                        "type": "object",
+                                        "properties": {
+                                          "nonce": {
+                                            "type": "boolean",
+                                            "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "description": "Content-Security-Policy of the public page."
                                       }
                                     },
                                     "additionalProperties": false,
@@ -53246,6 +53314,10 @@
                                             "type": "boolean",
                                             "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                           },
+                                          "clientGeo": {
+                                            "type": "boolean",
+                                            "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                          },
                                           "cmpTimeoutMs": {
                                             "type": "integer",
                                             "minimum": 0,
@@ -54332,6 +54404,17 @@
                                         },
                                         "additionalProperties": false,
                                         "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                      },
+                                      "csp": {
+                                        "type": "object",
+                                        "properties": {
+                                          "nonce": {
+                                            "type": "boolean",
+                                            "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "description": "Content-Security-Policy of the public page."
                                       }
                                     },
                                     "additionalProperties": false,
@@ -56937,6 +57020,10 @@
                                     "type": "boolean",
                                     "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                   },
+                                  "clientGeo": {
+                                    "type": "boolean",
+                                    "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                  },
                                   "cmpTimeoutMs": {
                                     "type": "integer",
                                     "minimum": 0,
@@ -58023,6 +58110,17 @@
                                 },
                                 "additionalProperties": false,
                                 "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                              },
+                              "csp": {
+                                "type": "object",
+                                "properties": {
+                                  "nonce": {
+                                    "type": "boolean",
+                                    "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                  }
+                                },
+                                "additionalProperties": false,
+                                "description": "Content-Security-Policy of the public page."
                               }
                             },
                             "additionalProperties": false,
@@ -58821,6 +58919,10 @@
                                         "description": "Use a colour like #4f46e5, #4f46e580 (with transparency), rgb(79 70 229 / 50%), hsl(243 75% 59%), oklch(0.51 0.23 277) or a name like white."
                                       },
                                       "description": "Gradient border colours (replaces color)."
+                                    },
+                                    "gradientMask": {
+                                      "type": "boolean",
+                                      "description": "Draw the gradient border as a masked ring, so a translucent fill shows what is behind the card, not the gradient. Default false."
                                     }
                                   },
                                   "additionalProperties": false
@@ -69259,6 +69361,10 @@
                                                 "type": "boolean",
                                                 "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                               },
+                                              "clientGeo": {
+                                                "type": "boolean",
+                                                "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                              },
                                               "cmpTimeoutMs": {
                                                 "type": "integer",
                                                 "minimum": 0,
@@ -70345,6 +70451,17 @@
                                             },
                                             "additionalProperties": false,
                                             "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                          },
+                                          "csp": {
+                                            "type": "object",
+                                            "properties": {
+                                              "nonce": {
+                                                "type": "boolean",
+                                                "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                              }
+                                            },
+                                            "additionalProperties": false,
+                                            "description": "Content-Security-Policy of the public page."
                                           }
                                         },
                                         "additionalProperties": false,
@@ -73064,6 +73181,10 @@
                                                 "type": "boolean",
                                                 "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                               },
+                                              "clientGeo": {
+                                                "type": "boolean",
+                                                "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                              },
                                               "cmpTimeoutMs": {
                                                 "type": "integer",
                                                 "minimum": 0,
@@ -74150,6 +74271,17 @@
                                             },
                                             "additionalProperties": false,
                                             "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                          },
+                                          "csp": {
+                                            "type": "object",
+                                            "properties": {
+                                              "nonce": {
+                                                "type": "boolean",
+                                                "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                              }
+                                            },
+                                            "additionalProperties": false,
+                                            "description": "Content-Security-Policy of the public page."
                                           }
                                         },
                                         "additionalProperties": false,
@@ -76755,6 +76887,10 @@
                                         "type": "boolean",
                                         "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                       },
+                                      "clientGeo": {
+                                        "type": "boolean",
+                                        "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                      },
                                       "cmpTimeoutMs": {
                                         "type": "integer",
                                         "minimum": 0,
@@ -77841,6 +77977,17 @@
                                     },
                                     "additionalProperties": false,
                                     "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                  },
+                                  "csp": {
+                                    "type": "object",
+                                    "properties": {
+                                      "nonce": {
+                                        "type": "boolean",
+                                        "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                      }
+                                    },
+                                    "additionalProperties": false,
+                                    "description": "Content-Security-Policy of the public page."
                                   }
                                 },
                                 "additionalProperties": false,
@@ -78639,6 +78786,10 @@
                                             "description": "Use a colour like #4f46e5, #4f46e580 (with transparency), rgb(79 70 229 / 50%), hsl(243 75% 59%), oklch(0.51 0.23 277) or a name like white."
                                           },
                                           "description": "Gradient border colours (replaces color)."
+                                        },
+                                        "gradientMask": {
+                                          "type": "boolean",
+                                          "description": "Draw the gradient border as a masked ring, so a translucent fill shows what is behind the card, not the gradient. Default false."
                                         }
                                       },
                                       "additionalProperties": false
@@ -99005,6 +99156,10 @@
                                             "type": "boolean",
                                             "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                           },
+                                          "clientGeo": {
+                                            "type": "boolean",
+                                            "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                          },
                                           "cmpTimeoutMs": {
                                             "type": "integer",
                                             "minimum": 0,
@@ -100091,6 +100246,17 @@
                                         },
                                         "additionalProperties": false,
                                         "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                      },
+                                      "csp": {
+                                        "type": "object",
+                                        "properties": {
+                                          "nonce": {
+                                            "type": "boolean",
+                                            "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "description": "Content-Security-Policy of the public page."
                                       }
                                     },
                                     "additionalProperties": false,
@@ -102810,6 +102976,10 @@
                                             "type": "boolean",
                                             "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                           },
+                                          "clientGeo": {
+                                            "type": "boolean",
+                                            "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                          },
                                           "cmpTimeoutMs": {
                                             "type": "integer",
                                             "minimum": 0,
@@ -103896,6 +104066,17 @@
                                         },
                                         "additionalProperties": false,
                                         "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                      },
+                                      "csp": {
+                                        "type": "object",
+                                        "properties": {
+                                          "nonce": {
+                                            "type": "boolean",
+                                            "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "description": "Content-Security-Policy of the public page."
                                       }
                                     },
                                     "additionalProperties": false,
@@ -106501,6 +106682,10 @@
                                     "type": "boolean",
                                     "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                   },
+                                  "clientGeo": {
+                                    "type": "boolean",
+                                    "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                  },
                                   "cmpTimeoutMs": {
                                     "type": "integer",
                                     "minimum": 0,
@@ -107587,6 +107772,17 @@
                                 },
                                 "additionalProperties": false,
                                 "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                              },
+                              "csp": {
+                                "type": "object",
+                                "properties": {
+                                  "nonce": {
+                                    "type": "boolean",
+                                    "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                  }
+                                },
+                                "additionalProperties": false,
+                                "description": "Content-Security-Policy of the public page."
                               }
                             },
                             "additionalProperties": false,
@@ -108274,6 +108470,10 @@
                                         "description": "Use a colour like #4f46e5, #4f46e580 (with transparency), rgb(79 70 229 / 50%), hsl(243 75% 59%), oklch(0.51 0.23 277) or a name like white."
                                       },
                                       "description": "Gradient border colours (replaces color)."
+                                    },
+                                    "gradientMask": {
+                                      "type": "boolean",
+                                      "description": "Draw the gradient border as a masked ring, so a translucent fill shows what is behind the card, not the gradient. Default false."
                                     }
                                   },
                                   "additionalProperties": false
@@ -120311,6 +120511,10 @@
                                                 "type": "boolean",
                                                 "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                               },
+                                              "clientGeo": {
+                                                "type": "boolean",
+                                                "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                              },
                                               "cmpTimeoutMs": {
                                                 "type": "integer",
                                                 "minimum": 0,
@@ -121397,6 +121601,17 @@
                                             },
                                             "additionalProperties": false,
                                             "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                          },
+                                          "csp": {
+                                            "type": "object",
+                                            "properties": {
+                                              "nonce": {
+                                                "type": "boolean",
+                                                "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                              }
+                                            },
+                                            "additionalProperties": false,
+                                            "description": "Content-Security-Policy of the public page."
                                           }
                                         },
                                         "additionalProperties": false,
@@ -124116,6 +124331,10 @@
                                                 "type": "boolean",
                                                 "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                               },
+                                              "clientGeo": {
+                                                "type": "boolean",
+                                                "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                              },
                                               "cmpTimeoutMs": {
                                                 "type": "integer",
                                                 "minimum": 0,
@@ -125202,6 +125421,17 @@
                                             },
                                             "additionalProperties": false,
                                             "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                          },
+                                          "csp": {
+                                            "type": "object",
+                                            "properties": {
+                                              "nonce": {
+                                                "type": "boolean",
+                                                "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                              }
+                                            },
+                                            "additionalProperties": false,
+                                            "description": "Content-Security-Policy of the public page."
                                           }
                                         },
                                         "additionalProperties": false,
@@ -127807,6 +128037,10 @@
                                         "type": "boolean",
                                         "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                       },
+                                      "clientGeo": {
+                                        "type": "boolean",
+                                        "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                      },
                                       "cmpTimeoutMs": {
                                         "type": "integer",
                                         "minimum": 0,
@@ -128893,6 +129127,17 @@
                                     },
                                     "additionalProperties": false,
                                     "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                  },
+                                  "csp": {
+                                    "type": "object",
+                                    "properties": {
+                                      "nonce": {
+                                        "type": "boolean",
+                                        "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                      }
+                                    },
+                                    "additionalProperties": false,
+                                    "description": "Content-Security-Policy of the public page."
                                   }
                                 },
                                 "additionalProperties": false,
@@ -129575,6 +129820,10 @@
                                             "description": "Use a colour like #4f46e5, #4f46e580 (with transparency), rgb(79 70 229 / 50%), hsl(243 75% 59%), oklch(0.51 0.23 277) or a name like white."
                                           },
                                           "description": "Gradient border colours (replaces color)."
+                                        },
+                                        "gradientMask": {
+                                          "type": "boolean",
+                                          "description": "Draw the gradient border as a masked ring, so a translucent fill shows what is behind the card, not the gradient. Default false."
                                         }
                                       },
                                       "additionalProperties": false
@@ -134492,6 +134741,10 @@
                                   "description": "Use a colour like #4f46e5, #4f46e580 (with transparency), rgb(79 70 229 / 50%), hsl(243 75% 59%), oklch(0.51 0.23 277) or a name like white."
                                 },
                                 "description": "Gradient border colours (replaces color)."
+                              },
+                              "gradientMask": {
+                                "type": "boolean",
+                                "description": "Draw the gradient border as a masked ring, so a translucent fill shows what is behind the card, not the gradient. Default false."
                               }
                             },
                             "additionalProperties": false
@@ -144689,6 +144942,10 @@
                                         "type": "boolean",
                                         "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                       },
+                                      "clientGeo": {
+                                        "type": "boolean",
+                                        "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                      },
                                       "cmpTimeoutMs": {
                                         "type": "integer",
                                         "minimum": 0,
@@ -145775,6 +146032,17 @@
                                     },
                                     "additionalProperties": false,
                                     "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                  },
+                                  "csp": {
+                                    "type": "object",
+                                    "properties": {
+                                      "nonce": {
+                                        "type": "boolean",
+                                        "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                      }
+                                    },
+                                    "additionalProperties": false,
+                                    "description": "Content-Security-Policy of the public page."
                                   }
                                 },
                                 "additionalProperties": false,
@@ -148494,6 +148762,10 @@
                                         "type": "boolean",
                                         "description": "In opt-out regions, show \u201cDo not sell or share my personal information\u201d in the footer (label: doNotSell). Default true."
                                       },
+                                      "clientGeo": {
+                                        "type": "boolean",
+                                        "description": "When the server cannot place the visitor (a creator proxy that forwards no visitor IP), the browser asks Linky Hub for its own country/state (up to 1.5 s) before falling back to the strictest rules. Default true."
+                                      },
                                       "cmpTimeoutMs": {
                                         "type": "integer",
                                         "minimum": 0,
@@ -149580,6 +149852,17 @@
                                     },
                                     "additionalProperties": false,
                                     "description": "CDN caching of the public page and purging your own Cloudflare zone."
+                                  },
+                                  "csp": {
+                                    "type": "object",
+                                    "properties": {
+                                      "nonce": {
+                                        "type": "boolean",
+                                        "description": "Give the page's scripts a per-request nonce in its (report-only) Content-Security-Policy, so browsers ignore 'unsafe-inline' for scripts. Makes every view render fresh, so CDN caching is skipped. Default false."
+                                      }
+                                    },
+                                    "additionalProperties": false,
+                                    "description": "Content-Security-Policy of the public page."
                                   }
                                 },
                                 "additionalProperties": false,
